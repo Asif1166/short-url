@@ -1,0 +1,4 @@
+venv
+.env
+schema.sql
+db.js
